@@ -192,7 +192,7 @@ export class InputObserver implements InputTypeObserver {
       this._moveDistance = null;
     }
 
-    // to contol
+    // to control
     const userWish = this._animationManager.getUserControl(param);
     const isEqual = equal(userWish.destPos, depaPos);
     const changeOption: ChangeEventOption = {
