@@ -33,11 +33,11 @@ export interface MoveKeyInputOption {
  * @ko eg.Axes.MoveKeyInput 모듈의 옵션 객체
  * @param {Array<Number>} [scale] Coordinate scale that a user can move<ko>사용자의 동작으로 이동하는 좌표의 배율</ko>
  * @param {Number} [scale[0]=1] Coordinate scale for the first axis<ko>첫번째 축의 배율</ko>
- * @param {Number} [scale[1]=1] Coordinate scale for the decond axis<ko>두번째 축의 배율</ko>
+ * @param {Number} [scale[1]=1] Coordinate scale for the second axis<ko>두번째 축의 배율</ko>
  **/
 
 /**
- * A module that passes the amount of change to eg.Axes when the move key stroke is occured. use two axis.
+ * A module that passes the amount of change to eg.Axes when the move key stroke occurs. use two axes.
  * @ko 이동키 입력이 발생했을 때의 변화량을 eg.Axes에 전달하는 모듈. 두 개 의 축을 사용한다.
  *
  * @example
